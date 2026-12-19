@@ -1,10 +1,10 @@
 Name:		hocr-tools
 Version:	20091007
-Release:	2
+Release:	3
 Summary:	Tools for manipulating and evaluating the hOCR format
 Group:		Office
 License:	Apache License
-URL:		https://code.google.com/p/hocr-tools/
+URL:		https://github.com/ocropus/hocr-tools
 Source0:	%{name}-%{version}.tar.bz2
 BuildArch:	noarch
 Requires:	python
